@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sign in · Deewar</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body data-page="login" class="login-body">
+<main class="login-wrap">
+  <div class="brand"><span class="mark"></span><span>Deewar</span></div>
+  <section class="card">
+    <h1>Sign in</h1>
+    <p class="muted">For Deewar administrators and authorised dealers.</p>
+    <div class="seg">
+      <button type="button" data-role="admin" class="on">Admin</button>
+      <button type="button" data-role="dealer">Dealer</button>
+    </div>
+    <form id="f" novalidate>
+      <div id="f-admin">
+        <label for="pw">Admin password</label>
+        <input id="pw" type="password" autocomplete="current-password">
+      </div>
+      <div id="f-dealer" hidden>
+        <label for="u">Username</label>
+        <input id="u" autocomplete="username">
+        <label for="p">Password</label>
+        <input id="p" type="password" autocomplete="current-password">
+      </div>
+      <p id="err" class="err" role="alert"></p>
+      <button class="btn primary block" id="go">Sign in</button>
+    </form>
+  </section>
+  <p class="muted small">Dealer passwords are issued by the Deewar admin team. Need access? Contact head office.</p>
+  <p class="small"><a href="/">Back to website</a></p>
+</main>
+<script src="portal.js"></script>
+</body>
+</html>
